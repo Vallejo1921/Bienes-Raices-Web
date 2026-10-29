@@ -18,6 +18,8 @@ from pathlib import Path
 
 from PIL import Image
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "WhatsApp Image 2026-10-28 at 5.25.50 PM.jpeg"
 ASSETS = ROOT / "assets"
